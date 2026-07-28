@@ -1,0 +1,6 @@
+C:/PROGRAMMING/STM32/Projects DUNE AI/IRBoardTesting/build_ninja/CMakeFiles/IRBoardTesting.dir
+C:/PROGRAMMING/STM32/Projects DUNE AI/IRBoardTesting/build_ninja/CMakeFiles/edit_cache.dir
+C:/PROGRAMMING/STM32/Projects DUNE AI/IRBoardTesting/build_ninja/CMakeFiles/rebuild_cache.dir
+C:/PROGRAMMING/STM32/Projects DUNE AI/IRBoardTesting/build_ninja/cmake/stm32cubemx/CMakeFiles/STM32_Drivers.dir
+C:/PROGRAMMING/STM32/Projects DUNE AI/IRBoardTesting/build_ninja/cmake/stm32cubemx/CMakeFiles/edit_cache.dir
+C:/PROGRAMMING/STM32/Projects DUNE AI/IRBoardTesting/build_ninja/cmake/stm32cubemx/CMakeFiles/rebuild_cache.dir

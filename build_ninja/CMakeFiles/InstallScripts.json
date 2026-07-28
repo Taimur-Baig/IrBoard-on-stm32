@@ -1,0 +1,8 @@
+{
+	"InstallScripts" : 
+	[
+		"C:/PROGRAMMING/STM32/Projects DUNE AI/IRBoardTesting/build_ninja/cmake_install.cmake",
+		"C:/PROGRAMMING/STM32/Projects DUNE AI/IRBoardTesting/build_ninja/cmake/stm32cubemx/cmake_install.cmake"
+	],
+	"Parallel" : false
+}
